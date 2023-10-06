@@ -1,8 +1,8 @@
 Bienvenido a la Wiki de pyTrainer!
 
-![Practicas con pyTrainer](/images/pytrainer1.png)
+![Practicas con pyTrainer](/images/pytrainer1.jpg)
 
-![Practicas con pyTrainer](/images/pytrainer2.png)
+![Practicas con pyTrainer](/images/pytrainer2.jpg)
 
 
 
