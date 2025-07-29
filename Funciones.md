@@ -21,6 +21,6 @@ Intenta conectar a una red Wi-Fi
 
 Devuelve:
 
-**True ** si se pudo conectar
+**True** si se pudo conectar
 
-**False ** si no pudo
+**False** si no pudo
