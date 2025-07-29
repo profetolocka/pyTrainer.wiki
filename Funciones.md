@@ -13,7 +13,7 @@ Retorna la distancia en milimetros
 ### conectaWifi (red, password)
 Intenta conectar a una red Wi-Fi
 
-**red **= nombre (SSID) de la red
+**red** = nombre (SSID) de la red
 
 **password** = contraseña de la red
 
