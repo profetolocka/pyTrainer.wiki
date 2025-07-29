@@ -1,4 +1,3 @@
-# Definiciones
 La librería pyTrainer.py incluye una serie de definiciones que simplifican la escritura del código.
 
 ## Salidas
